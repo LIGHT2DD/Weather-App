@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+    <main class="app-shell">
+        <section class="hero-panel">
+            <p class="eyebrow">Weather lookup</p>
+            <h1>Search any city and see the current temperature.</h1>
+            <p class="subtitle">Type a city name, press search, and the app will fetch live weather data.</p>
+
+            <form class="search-form" autocomplete="off">
+                <input type="text" class="search-area" name="city" placeholder="Search for a city, e.g. London" aria-label="City name">
+                <button type="submit">Search</button>
+            </form>
+
+            <p class="status" id="status">Enter a city to begin.</p>
+        </section>
+
+        <section class="weather-card" aria-live="polite">
+            <div class="temperature-wrap">
+                <p class="temperature" id="temperature">--</p>
+                <span class="unit">C</span>
+            </div>
+            <div class="location-block">
+                <p class="city" id="city-name">No location selected</p>
+                <p class="timestamp" id="updated-at">Waiting for a search</p>
+            </div>
+            <div class="condition-block">
+                <p class="condition-label">Condition</p>
+                <p class="condition-value" id="condition">--</p>
+            </div>
+        </section>
+    </main>
+
+    <script src="system.js"></script>
+</body>
+</html>
